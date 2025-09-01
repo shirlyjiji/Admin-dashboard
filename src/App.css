@@ -1,38 +1,319 @@
-.App {
-  text-align: center;
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  font-family: 'poppins';
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  background-color: #edf2f6;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Admin page Sidebar */
+#admin-menu {
+  /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); */
+  padding: 10px 50px 10px 20px;
+  background-color: #ffffff;
+  /* position: fixed; */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.admin-logo {
+  width: 140px;
+  height: 70px;
+}
+
+#Io-icon {
+  font-size: 20px;
+  background-color: aliceblue;
+  border-radius: 10px;
+  padding: 5px 10px 5px 10px;
+}
+
+.admin-panel {
+  background-color: #ffffff;
   display: flex;
   flex-direction: column;
+  position: fixed;
+  height: 100%;
+  overflow-y: auto;
+  float: left;
+  padding: 20px 40px;
+  color: rgb(109, 109, 109);
+  line-height: 4;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#sidebarcolumn {
+  padding-top: 8rem;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: rgb(109, 109, 109);
+}
+
+.nav-item:hover {
+  color: #0d6efd;
+}
+
+.nav-item:focus {
+  color: #0d6efd;
+}
+
+.nav-item:active {
+  color: #0d6efd;
+}
+
+/* Admin Content */
+.admin-panel1 {
+  background-color: #edf2f6;
+  height: 100vh;
+}
+
+.admin-container {
+  padding: 5em 2rem;
+  background-color: #edf2f6;
+  margin-left: 10rem;
+}
+
+/* .admin-content {
+  background-color: #edf2f6;
+} */
+
+.dashboard-h2 {
+  padding: 3rem;
+  margin-left: 3rem;
+}
+
+#propertybox {
+  margin-left: 3rem;
+}
+
+.chartsale {
+  padding: 1rem;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.revenue {
+  padding: 2rem;
+}
+
+/* Admin propertyList */
+
+.admin-search {
+  width: 50%;
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  padding-left: 25px;
+  margin: 2rem;
+  border-radius: 10rem;
+}
+
+#propertytable {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding-top: 20px;
+  margin-left: 2rem;
+}
+
+tbody tr:hover {
+  background-color: #f8f8f8;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* customers */
+
+.customer-search {
+  width: 60%;
+  background-color: #ffffff;
+  border: none;
+  outline: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  padding-left: 25px;
+  margin: 2rem;
+  border-radius: 10rem;
+}
+
+/* Edit property */
+
+#editproperty-cont {
+  width: 70%;
+  background-color: #ffffff;
+  margin-left: 12em;
+  margin-top: 5em;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#cancel-propbtn {
+  margin-top: 20px;
+  padding: 7px 30px;
+  border-radius: 5px;
+}
+
+#save-propbtn {
+  margin-top: 20px;
+  margin-left: 20px;
+  padding: 7px 30px;
+  border-radius: 5px;
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.editproperty-head {
+  padding-bottom: 30px;
+  padding-left: 15rem;
+}
+
+/* Edit User Page */
+
+#edituser-cont {
+  width: 70%;
+  background-color: #ffffff;
+  margin-left: 12em;
+  margin-top: 5em;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  line-height: 2.2;
+}
+
+.edituser-head {
+  padding-bottom: 30px;
+  padding-left: 15rem;
+}
+
+#canceluser-btn {
+  margin-top: 20px;
+  padding: 7px 30px;
+  border-radius: 5px;
+}
+
+#saveuser-btn {
+  margin-top: 20px;
+  margin-left: 20px;
+  padding: 7px 30px;
+  border-radius: 5px;
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* Property View */
+
+#prop-view {
+  background-color: rgb(255, 251, 246);
+  width: 95%;
+  margin-left: 3rem;
+  margin-top: 3rem;
+  padding: 2rem;
+}
+
+.view-img {
+  border-radius: 20px;
+  object-fit: cover;
+  width: 100%;
+  height: 20%;
+  color: #000000;
+}
+
+#view-head {
+  padding-top: 2rem;
+}
+
+#view-icons {
+  /* padding-left: 20rem;
+  padding-top: 1rem;
+  letter-spacing: 1px;
+  word-spacing: 2px; */
+}
+
+/* owner-img */
+
+#owner-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin-top: -80px;
+  margin-left: 5rem;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.owner-name {
+  padding-left: 8rem;
+  padding-top: 2rem;
+  font-family: "poppins";
+}
+
+.owner-type {
+  padding-left: 9.3rem;
+  text-transform: uppercase;
+  color: #0d6efd;
+  font-family: "poppins";
+}
+
+.owner-address {
+  padding-left: 2rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+  color: #4d4c4c;
+  font-family: "poppins";
+}
+
+#social-icons {
+  margin-left: 4rem;
+  width: 100%;
+}
+
+.owner-insta {
+  padding: 10px;
+  padding-left: 18px;
+  background-color: #edf2f6;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  font-size: 24px;
+  color: #0d6efd;
+  width: 60px;
+  height: 60px;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+
 }
 
-.App-link {
-  color: #61dafb;
+#owner-price {
+  padding: 20px 50px;
+  font-size: 20px;
+  margin-left: 3rem;
+  
+}
+.owner-pricetag{
+  display: flex;
+}
+#owner-chat{
+  background-color: #edf2f6;
+  padding: 15px 45px;
+  color: #000000;
+  font-size: 16px;
+  margin: 1rem;
+  margin-left: 3.8rem;
+  
+}
+#owner-chat:hover{
+border: 1px solid blue;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+#icon-features {
+  margin-top: 20px;
+  line-height: 50px;
+  border:transparent;
+  outline:transparent;
 }
